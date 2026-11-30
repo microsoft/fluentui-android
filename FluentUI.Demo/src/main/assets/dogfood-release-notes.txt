@@ -3,7 +3,7 @@ What's new
 Fluent v2:
 Fix/enhancement:
     1. Tokenized Button now exposes its label as semantic text instead of editable text, so accessibility services no longer announce buttons as editable fields.
-    2. ToggleSwitchTokens retains its Parcelable API for compatibility. Its theme dimensions remain excluded from parcel data, as before.
+    2. Breaking change since 0.3.16: ToggleSwitchTokens no longer implements Parcelable. Code that passes it to a Parcelable API or relies on a subclass inheriting Parcelable must be updated.
     3. fluentui_core clean-up: BasicChipTokens uses the non-deprecated kotlinx.parcelize annotation, and unused imports were removed. No API or behaviour change.
 
 Note:
